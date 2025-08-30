@@ -1,0 +1,18 @@
+{
+  "name": "gameshift",
+  "version": "0.0.1",
+  "description": "A mobile game that combines pet care, surreal exploration, and strategic battling.",
+  "scripts": {
+    "start": "http-server ."
+  },
+  "keywords": [
+    "game",
+    "pet",
+    "battle"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "http-server": "^14.0.0"
+  }
+}
